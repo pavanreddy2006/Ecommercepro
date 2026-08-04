@@ -1,0 +1,338 @@
+/* ===========================
+   ApexSphere - style.css
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f7fb;
+}
+
+/* ===========================
+   Navbar
+=========================== */
+
+.navbar{
+    background:#0d6efd;
+    padding:18px 0;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.navbar-brand{
+    font-size:35px;
+    font-weight:bold;
+    color:white !important;
+}
+
+.navbar .btn{
+    margin-left:12px;
+    border-radius:30px;
+    font-weight:bold;
+    padding:10px 28px;
+    transition:.3s;
+}
+
+.btn-outline-light:hover{
+    background:white;
+    color:#0d6efd;
+}
+
+.btn-light:hover{
+    background:#ffd43b;
+}
+
+.btn-warning:hover{
+    background:white;
+    color:black;
+}
+
+/* ===========================
+   Hero Section
+=========================== */
+
+.hero{
+    background-image: url("/images/img.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 80vh;
+}
+
+.overlay{/* ===========================
+   Add Product Page
+=========================== */
+
+.add-product-body{
+
+    background:linear-gradient(135deg,#0d6efd,#6f42c1);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.add-container{
+
+    width:450px;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+    text-align:center;
+
+}
+
+.add-container .icon{
+
+    font-size:60px;
+    margin-bottom:10px;
+
+}
+
+.add-container h2{
+
+    color:#0d6efd;
+    margin-bottom:25px;
+
+}
+
+.add-container input,
+.add-container textarea{
+
+    width:100%;
+    padding:14px;
+    margin:10px 0;
+    border-radius:10px;
+    border:1px solid #ccc;
+    font-size:16px;
+    resize:none;
+
+}
+
+.add-container input:focus,
+.add-container textarea:focus{
+
+    outline:none;
+    border:2px solid #0d6efd;
+
+}
+
+.add-btn{
+
+    width:100%;
+    padding:14px;
+    margin-top:15px;
+    background:#0d6efd;
+    color:white;
+    border:none;
+    border-radius:30px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+.add-btn:hover{
+
+    background:#084298;
+    transform:scale(1.03);
+
+}
+
+.back-link{
+
+    display:inline-block;
+    margin-top:20px;
+    text-decoration:none;
+    color:#0d6efd;
+    font-weight:bold;
+
+}
+
+.back-link:hover{
+
+    color:#6f42c1;
+
+}
+
+    width:100%;
+    height:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.hero h1{
+
+    color:white;
+
+    font-size:55px;
+
+    font-weight:300;
+
+}
+
+.hero h2{
+
+    color:#FFD700;
+
+    font-size:80px;
+
+    font-weight:bold;
+
+    margin-bottom:25px;
+
+}
+
+.hero p{
+
+    color:white;
+
+    font-size:22px;
+
+    margin-bottom:30px;
+
+}
+
+.hero .btn{
+
+    padding:12px 35px;
+
+    border-radius:30px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+   Categories
+=========================== */
+
+.category-title{
+
+    font-size:38px;
+
+    font-weight:bold;
+
+    text-align:center;
+
+    margin:60px 0 40px;
+
+    color:#0d6efd;
+
+}
+
+.category-card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+
+    transition:.3s;
+
+    cursor:pointer;
+
+}
+
+.category-card:hover{
+
+    transform:translateY(-10px);
+
+    background:#0d6efd;
+
+    color:white;
+
+}
+
+.category-card img{
+
+    width:90px;
+
+    height:90px;
+
+    margin-bottom:15px;
+
+}
+
+.category-card h5{
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+footer{
+
+    background:#0d6efd;
+
+    color:white;
+
+    text-align:center;
+
+    padding:18px;
+
+    margin-top:60px;
+
+    font-size:18px;
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+.hero{
+
+height:60vh;
+
+}
+
+.hero h1{
+
+font-size:35px;
+
+}
+
+.hero h2{
+
+font-size:50px;
+
+}
+
+.navbar-brand{
+
+font-size:26px;
+
+}
+
+.category-card{
+
+margin-bottom:20px;
+
+}
+
+}

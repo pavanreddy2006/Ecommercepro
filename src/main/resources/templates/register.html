@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ApexSphere | Register</title>
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',Arial,sans-serif;
+}
+
+
+body{
+
+    height:100vh;
+
+    background:linear-gradient(
+        135deg,
+        #0d6efd,
+        #00c6ff,
+        #6a11cb
+    );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+/* Register Card */
+
+.register-card{
+
+    width:450px;
+
+    padding:40px;
+
+    background:rgba(255,255,255,0.18);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,0.25);
+
+    text-align:center;
+
+    color:white;
+
+}
+
+
+
+/* Logo */
+
+.logo{
+
+    font-size:38px;
+
+    font-weight:bold;
+
+    color:#FFD700;
+
+    margin-bottom:10px;
+
+}
+
+
+.register-card h2{
+
+    font-size:30px;
+
+    margin-bottom:10px;
+
+}
+
+
+.register-card p{
+
+    margin-bottom:25px;
+
+}
+
+
+
+/* Input */
+
+.input-box{
+
+    display:flex;
+
+    align-items:center;
+
+    background:white;
+
+    padding:14px 20px;
+
+    border-radius:30px;
+
+    margin-bottom:18px;
+
+}
+
+
+.input-box i{
+
+    color:#0d6efd;
+
+    margin-right:12px;
+
+}
+
+
+.input-box input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    font-size:16px;
+
+}
+
+
+
+/* Button */
+
+.register-btn{
+
+    width:100%;
+
+    padding:14px;
+
+    background:#FFD700;
+
+    color:black;
+
+    border:none;
+
+    border-radius:30px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+.register-btn:hover{
+
+    background:white;
+
+    transform:scale(1.05);
+
+}
+
+
+
+/* Login Link */
+
+.login-link{
+
+    margin-top:25px;
+
+}
+
+
+.login-link a{
+
+    color:#FFD700;
+
+    font-weight:bold;
+
+    text-decoration:none;
+
+}
+
+
+.login-link a:hover{
+
+    text-decoration:underline;
+
+}
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+<div class="register-card">
+
+
+<div class="logo">
+
+🛒 ApexSphere
+
+</div>
+
+
+<h2>Create Account</h2>
+
+
+<p>Join ApexSphere and start shopping</p>
+
+
+
+<form action="/register" method="post">
+
+
+
+<div class="input-box">
+
+<i class="fa-solid fa-user"></i>
+
+<input 
+type="text"
+name="name"
+placeholder="Full Name"
+required>
+
+</div>
+
+
+
+<div class="input-box">
+
+<i class="fa-solid fa-envelope"></i>
+
+<input 
+type="email"
+name="email"
+placeholder="Email Address"
+required>
+
+</div>
+
+
+
+
+<div class="input-box">
+
+<i class="fa-solid fa-phone"></i>
+
+<input 
+type="text"
+name="phone"
+placeholder="Phone Number"
+required>
+
+</div>
+
+
+
+
+<div class="input-box">
+
+<i class="fa-solid fa-lock"></i>
+
+<input 
+type="password"
+name="password"
+placeholder="Create Password"
+required>
+
+</div>
+
+
+
+
+<button class="register-btn"
+type="submit">
+
+Register
+
+</button>
+
+
+
+</form>
+
+
+
+<div class="login-link">
+
+Already have an account?
+
+<a href="/login">
+
+Login
+
+</a>
+
+
+</div>
+
+
+
+</div>
+
+
+</body>
+
+</html>
