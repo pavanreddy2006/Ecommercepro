@@ -213,10 +213,6 @@ The app ships with a ready-made image catalog under `static/images/`, covering c
 > - User Login
 > - User Registration
 
-```markdown
-![Home Page](src/main/resources/static/images/homepage.png)
-```
-
 ---
 
 ## 🗄️ Database Schema
