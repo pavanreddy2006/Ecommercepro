@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛒 E-Commerce Web Application
+# 🛒 Simple E-Commerce Web Application
 
 **A full-stack e-commerce platform built with Java Spring Boot**
 
@@ -16,20 +16,20 @@
 
 ## 📖 Project Overview
 
-This project demonstrates the development of a complete e-commerce application using the **Spring Boot** framework. It follows the **MVC architecture** and includes product management, user management, database integration, and a web-based frontend — all wrapped in a clean, responsive interface.
+This project is a complete e-commerce web application built using **Spring Boot**, following the **MVC architecture** with a proper service layer. It includes product management, user management, MySQL database integration, and a Thymeleaf-based responsive frontend with a full product image catalog.
 
 ---
 
 ## ✨ Features
 
 - 🔐 User registration and login
-- 🛍️ Product listing
+- 🛍️ Product listing with a rich image catalog
 - 📄 Product details page
 - 🗂️ Category-based product organization
 - 🖼️ Image display for products
 - 🗄️ MySQL database integration
 - 📱 Responsive user interface
-- 🏗️ Spring Boot MVC architecture
+- 🏗️ Spring Boot MVC architecture with a dedicated service layer
 - ♻️ CRUD operations for products and users
 
 ---
@@ -81,27 +81,64 @@ This project demonstrates the development of a complete e-commerce application u
 ## 📁 Project Structure
 
 ```text
-src
-├── main
-│   ├── java/com/example/demo
-│   │   ├── controller
-│   │   │   ├── HomeController.java
-│   │   │   ├── ProductController.java
-│   │   │   └── UserController.java
-│   │   ├── entity
-│   │   │   ├── Product.java
-│   │   │   └── User.java
-│   │   ├── repository
-│   │   │   ├── ProductRepository.java
-│   │   │   └── UserRepository.java
-│   │   ├── service
-│   │   └── serviceimplementation
-│   └── resources
-│       ├── static
-│       │   ├── css
-│       │   └── images
-│       ├── templates
-│       └── application.properties
+Simple-Ecommerce/
+├── .mvn/
+├── .settings/
+├── src/
+│   ├── main/
+│   │   ├── java/com/example/demo/
+│   │   │   ├── controller/
+│   │   │   │   ├── HomeController.java
+│   │   │   │   ├── ProductController.java
+│   │   │   │   └── UserController.java
+│   │   │   ├── entity/
+│   │   │   │   ├── Product.java
+│   │   │   │   └── User.java
+│   │   │   ├── repository/
+│   │   │   │   ├── ProductRepository.java
+│   │   │   │   └── UserRepository.java
+│   │   │   ├── service/
+│   │   │   │   ├── ProductService.java
+│   │   │   │   └── UserService.java
+│   │   │   ├── serviceimplementation/
+│   │   │   └── SimpleEcommerceApplication.java
+│   │   └── resources/
+│   │       ├── static/
+│   │       │   ├── css/
+│   │       │   └── images/
+│   │       │       ├── Fashion.jpg
+│   │       │       ├── Tablet.jpg
+│   │       │       ├── bag.jpg
+│   │       │       ├── camera.jpg
+│   │       │       ├── earbuds.jpg
+│   │       │       ├── fridge.jpg
+│   │       │       ├── headphone.jpg
+│   │       │       ├── img.jpg
+│   │       │       ├── img2.jpg
+│   │       │       ├── keyboard.jpg
+│   │       │       ├── laptop.jpg
+│   │       │       ├── laptopbag.jpg
+│   │       │       ├── mobile.jpg
+│   │       │       ├── monitor.jpg
+│   │       │       ├── mouse.jpg
+│   │       │       ├── powerbank.jpg
+│   │       │       ├── shoes.jpg
+│   │       │       ├── smarttv.jpg
+│   │       │       └── watch.jpg
+│   │       ├── templates/
+│   │       └── application.properties
+│   └── test/
+│       └── java/com/example/demo/
+│           └── SimpleEcommerceApplicationTests.java
+├── .classpath
+├── .factorypath
+├── .gitattributes
+├── .gitignore
+├── .project
+├── HELP.md
+├── README.md
+├── mvnw
+├── mvnw.cmd
 └── pom.xml
 ```
 
@@ -119,13 +156,13 @@ src
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/pavanreddy2006/Planning-to-Travel.git
+git clone https://github.com/pavanreddy2006/Simple-Ecommerce.git
 ```
 
 ### 2️⃣ Navigate to the Project
 
 ```bash
-cd Planning-to-Travel
+cd Simple-Ecommerce
 ```
 
 ### 3️⃣ Configure MySQL
@@ -161,7 +198,13 @@ http://localhost:8080
 
 ---
 
-## 🖼️ Screenshots
+## 🖼️ Product Catalog
+
+The app ships with a ready-made image catalog under `static/images/`, covering categories like:
+
+`Fashion` · `Tablets` · `Bags` · `Cameras` · `Earbuds` · `Fridges` · `Headphones` · `Keyboards` · `Laptops` · `Mobiles` · `Monitors` · `Mice` · `Powerbanks` · `Shoes` · `Smart TVs` · `Watches`
+
+### Screenshots
 
 > Add screenshots of the following pages:
 > - Home Page
@@ -211,12 +254,27 @@ http://localhost:8080
 
 ---
 
+## 🏗️ Architecture
+
+This project follows a clean layered architecture:
+
+```
+Controller  →  Service  →  Repository  →  Database
+```
+
+- **Controller** – handles HTTP requests and routes them
+- **Service / Service Implementation** – contains business logic
+- **Repository** – handles data access via Spring Data JPA
+- **Entity** – maps Java objects to database tables
+
+---
+
 ## 🎓 Learning Outcomes
 
 Through this project, I gained practical experience in:
 
 - Spring Boot application development
-- MVC architecture
+- MVC architecture with a service layer
 - RESTful web application concepts
 - Database integration with MySQL
 - JPA and Hibernate
